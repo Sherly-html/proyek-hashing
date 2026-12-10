@@ -1,0 +1,16 @@
+{
+  "status": "kandidat",
+  "nama_berkas": "PikabuuSTOP_Demo_version.rar",
+  "jenis_berkas": "RAR (arsip terkompresi; dibaca sebagai byte utuh, tidak diekstrak)",
+  "lokasi": "D:\\UAS-STATISTIK\\uji\\PikabuuSTOP_Demo_version.rar",
+  "ukuran_byte": 31906530,
+  "ukuran_MB_desimal": 31.90653,
+  "sha256_berkas": "82ffddffa5aa94a88a9b2b048a07c1ee4ac3da6299e20a902c32f369f8e4ce75",
+  "digest_acuan_sha256": "82ffddffa5aa94a88a9b2b048a07c1ee4ac3da6299e20a902c32f369f8e4ce75",
+  "digest_acuan_blake2b_256": "96c05b49d58f3174a90c4d926eb4a16e467321dff34e5224bbca875f6ff0c137",
+  "blake2b_digest_size_byte": 32,
+  "dibuat_pada": "2026-12-05T17:17:23+07:00",
+  "python": "3.13.7",
+  "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "catatan": "Kandidat. Belum final sampai lolos pilot dan disetujui pada Gate B."
+}

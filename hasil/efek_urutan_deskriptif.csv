@@ -1,0 +1,5 @@
+algoritma,posisi_dalam_pasangan,n,rata2_ms,median_ms,SD_ms
+BLAKE2b-256,kedua,12,38.951742,37.740200,4.507153
+BLAKE2b-256,pertama,18,37.303650,37.257750,1.022716
+SHA-256,kedua,18,15.652744,15.586800,0.585086
+SHA-256,pertama,12,15.597283,15.609900,0.306868
