@@ -1,4 +1,0 @@
-variabel,pair_id,nilai_ms,kategori,pagar_bawah_1.5,pagar_atas_1.5,pagar_bawah_3,pagar_atas_3,algoritma_pertama_pada_pasangan
-SHA-256 (ms),10,17.461700,ringan (di luar 1.5xIQR),14.417650,16.713250,13.556800,17.574100,BLAKE2b-256
-BLAKE2b-256 (ms),4,52.896800,ekstrem (di luar 3xIQR),34.717900,40.121100,32.691700,42.147300,SHA-256
-D = BLAKE2b - SHA-256 (ms),4,37.537800,ekstrem (di luar 3xIQR),18.619100,25.051100,16.207100,27.463100,SHA-256
