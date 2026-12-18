@@ -1,0 +1,28 @@
+{
+  "session_id": "20261206-152815",
+  "mode": "PILOT",
+  "seed": 123,
+  "pasangan_target": 15,
+  "mulai": "2026-12-06T15:28:15.188+07:00",
+  "status": "BELUM SELESAI",
+  "catatan_status": [],
+  "argumen": [
+    "--mode",
+    "pilot",
+    "--seed",
+    "123"
+  ],
+  "python": "3.13.7",
+  "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "prosesor_menurut_python": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "skrip_sha256": "df4bf38b813caa8f1de6efb122143db55a1e5af47cd68b53a77cd8012f524f35",
+  "berkas": {
+    "nama": "PikabuuSTOP_Demo_version.rar",
+    "ukuran_byte": 31906530,
+    "sha256": "82ffddffa5aa94a88a9b2b048a07c1ee4ac3da6299e20a902c32f369f8e4ce75",
+    "status_konfigurasi": "kandidat"
+  },
+  "csv": "D:\\UAS-STATISTIK\\proyek-hashing\\data\\pilot\\pilot.csv",
+  "selesai": "2026-12-06T15:37:53.821+07:00"
+}

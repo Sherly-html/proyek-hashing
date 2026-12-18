@@ -1,0 +1,90 @@
+{
+  "session_id": "20261206-204532",
+  "mode": "UJI-KODE",
+  "seed": 1,
+  "sumber_seed": "bawaan uji-kode",
+  "pasangan_target": 3,
+  "mulai": "2026-12-06T20:45:32.735+07:00",
+  "status": "PASS",
+  "catatan_status": [],
+  "argumen": [
+    "--mode",
+    "uji-kode"
+  ],
+  "python": "3.13.7",
+  "openssl": "OpenSSL 3.0.16 11 Feb 2025",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "prosesor_menurut_python": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "skrip_sha256": "e1cfb1fcfa62ef8288fe8ee3212370438c60c75aad27bdb459215b55fc55c0d4",
+  "berkas": {
+    "nama": "uji_kode.bin (acak, sementara)",
+    "ukuran_byte": 2000000,
+    "sha256": "d5a37d081859ef653e499bf82c89432b86912bfb28bbf6b920131d51b0222924",
+    "status_konfigurasi": "sementara"
+  },
+  "csv": "D:\\UAS-STATISTIK\\proyek-hashing\\data\\uji_kode\\uji_kode_20261206-204532.csv",
+  "checklist": {
+    "dilewati": "mode uji-kode"
+  },
+  "integritas_awal": "OK: ukuran, SHA-256, dan BLAKE2b-256 sama dengan konfigurasi",
+  "rng_seed_efektif": "1-1",
+  "percobaan_sesi": [
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      3
+    ]
+  ],
+  "warmup_ms": {
+    "SHA-256": [
+      1.0634,
+      1.2216,
+      0.9695,
+      1.1325,
+      1.0442
+    ],
+    "BLAKE2b-256": [
+      2.4802,
+      2.5054,
+      2.9166,
+      2.5083,
+      2.5319
+    ]
+  },
+  "integritas_akhir": "OK: ukuran dan SHA-256 sama dengan konfigurasi",
+  "audit": [
+    [
+      "Semua baris berlabel mode UJI-KODE",
+      true
+    ],
+    [
+      "Tidak ada pasangan yang dihitung dua kali (maks. 1 percobaan valid per nomor pasangan)",
+      true
+    ],
+    [
+      "Semua baris pada pasangan valid: digest cocok dan waktu > 0",
+      true
+    ],
+    [
+      "Ukuran berkas di semua baris valid sama dengan konfigurasi",
+      true
+    ],
+    [
+      "Pasangan valid: 3 dari 3 (target)",
+      true
+    ],
+    [
+      "Jumlah pengukuran valid: 6 dari 6",
+      true
+    ]
+  ],
+  "tidak_valid_di_csv": 0,
+  "selesai": "2026-12-06T20:45:33.011+07:00"
+}
